@@ -10,6 +10,7 @@ public class GestionePolizzeApplication {
 
 		SpringApplication.run(GestionePolizzeApplication.class, args);
 
+		
 	}
 
 }
