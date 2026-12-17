@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: github-pipeline-token
+  annotations:
+    kubernetes.io/service-account.name: github-pipeline
+type: kubernetes.io/service-account-token
