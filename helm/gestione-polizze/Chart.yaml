@@ -1,0 +1,6 @@
+apiVersion: v2
+name: gestione-polizze
+description: Microservizio Spring Boot per la gestione delle polizze
+type: application
+version: 0.1.0
+appVersion: "1.0"

@@ -1,0 +1,29 @@
+replicaCount: 1
+
+image:
+  repository: quay.io/mariusmocanuaia/gestione-polizze
+  tag: "1.0"
+  pullPolicy: IfNotPresent
+
+service:
+  port: 8083
+
+route:
+  enabled: true
+
+config:
+  datasourceUrl: "jdbc:postgresql://postgres:5432/polizzedb"
+  pagamentiUrl: "http://gestione-pagamenti:8084"
+  javaToolOptions: "-XX:MaxRAMPercentage=75.0"
+
+database:
+  secretName: postgres-credenziali
+  userKey: POSTGRESQL_USER
+  passwordKey: POSTGRESQL_PASSWORD
+
+resources:
+  requests:
+    memory: 384Mi
+    cpu: 200m
+  limits:
+    memory: 768Mi
